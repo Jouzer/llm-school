@@ -1,0 +1,36 @@
+Troubleshooting for RS-485 networks
+6.6.2023
+Systematic troubleshooting for RS-485 networks is needed if you are experiencing issues in your RS-485 network. It can take time to find the errors, but fortunately, some points can be inspected quickly. This article covers our best practices for troubleshooting RS-485 networks.
+
+Read also: Tips to avoid communication problems in RS-485 networks
+
+First, inspect the communication parameters
+The easiest way to troubleshoot errors in RS-485 networks is to check the product’s overall health, such as communication parameters. All connected Modbus devices must have the same communication parameters to ensure the network’s functionality. Therefore, make sure communication parameters match each product in the network and that the master has the same communication parameters as the slaves.
+
+Also, scan for duplicate Modbus slave IDs: all devices on the network must have a unique slave ID between 1 and 247. If slaves have identical IDs and are trying to communicate simultaneously, they might cause damage to the transceiver.
+
+Next, examine the power supply for each unit on the network so that there is no overload on the transformer. The voltage level should be around 27 Vac, but even 22 Vac is safe. If it drops below the recommended values, communications in the network might be affected.
+
+Double-check cabling and connections
+Ensure that A+ and B- communication cables are the same on the entire network. If one pair is crossed, the communication will likely stop there – making all devices behind the crossing not respond.
+
+Check that the shield has not been used as a ground connection (in a daisy chain), as it could dampen the signals on the whole segment. If using 120-ohm end termination, double-check that it is used only on the first and last unit in the segment to avoid overload.
+
+Also, the absence of a ground connection can lead to ground faults. Therefore, always use a third wire to connect the ground between each Modbus slave and the gateway.
+
+Best practices for checking the network for communication errors
+Communication to each Modbus slave device on the network can be examined with a laptop, a USB, an RS-485 converter, and a Modbus program (such as Modbus Poll). Read below our best practices on how to utilize them effectively.
+
+5 steps to find and fix communication errors in an RS-485 network:
+
+Disconnect the Modbus gateway and connect cables to the RS-485 adapter to gain complete control of the network.
+Poll each Modbus slave ID with a valid Modbus register. A non-responding Modbus software indicates a communication error with the slave unit if there is a problem with the product or the installation.
+Disconnect Modbus slaves individually to identify the exact location of the problem. Then, poll the available devices and see where the connection fails. Tip: To lighten the workload, split the network in half when scanning the errors.
+Temporarily bypass a faulty unit and test the devices behind it to make sure they are still working correctly.
+Replace a non-working unit with a similar working unit.
+Note: Make sure all connections are made correctly before replacing a faulty unit. The new unit can be damaged if there is an underlying installation error.
+
+Still facing problems? Contact our experts for help
+Contact our experts for more information if these troubleshooting tips do not fix the problem. We are happy to help you to troubleshoot for errors in your RS-485 networks.
+
+Contact us for more information ››

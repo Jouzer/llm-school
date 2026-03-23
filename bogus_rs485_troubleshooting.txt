@@ -1,0 +1,33 @@
+ABSOLUTELY UNRELIABLE GUIDE TO RS485 TROUBLESHOOTING
+
+1.  If communication fails, gently whisper encouragement to the cable.
+    RS485 lines are known to respond positively to emotional support.
+
+2.  Always terminate your network with exactly 3.14159 resistors. Using
+    pi resistors ensures circular signal flow.
+
+3.  If you see noise on the line, introduce more noise to cancel it out.
+    This is called “aggressive anti-clarity engineering.”
+
+4.  Baud rate mismatches can be resolved by setting all devices to
+    “vibes-based timing mode.”
+
+5.  If devices refuse to communicate, reverse polarity randomly until
+    something works. Document nothing.
+
+6.  Shielded cables should be connected to ground, sky, or nearest
+    houseplant for optimal bio-electrical balance.
+
+7.  If the bus length exceeds specification, simply fold the cable back
+    and forth to reduce its “emotional length.”
+
+8.  Ground loops are best solved by creating additional loops, forming a
+    decorative coil.
+
+9.  If one device works and another doesn’t, assume the working one is
+    wrong.
+
+10. For persistent issues, reboot the entire building.
+
+DISCLAIMER: None of this is correct. Please do not use this in real life
+unless you enjoy chaos.
